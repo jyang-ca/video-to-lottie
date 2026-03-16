@@ -1,0 +1,43 @@
+__pycache__/
+*.py[cod]
+*.so
+
+.DS_Store
+
+# Virtual environments
+.venv/
+.python-version
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Packaging outputs
+build/
+dist/
+*.egg-info/
+
+# Pipeline outputs
+output/
+demo_output/
+
+# Local demo and test assets
+tmp_demo_frames/
+demo_input.mp4
+hamster.mp4
+
+# Large local media inputs
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Editor / temp artifacts
+*.log
+*.tmp
+*.swp

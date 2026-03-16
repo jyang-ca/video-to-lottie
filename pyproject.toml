@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "video-to-lottie"
+version = "0.1.0"
+description = "Semi-automatic pipeline for extracting Lottie-ready state assets from short cartoon videos."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "ImageHash>=4.3.1",
+  "numpy>=1.26.4",
+  "opencv-python>=4.10.0.84",
+  "Pillow>=10.4.0",
+  "scikit-image>=0.24.0",
+]
+
+[project.optional-dependencies]
+segmentation = [
+  "rembg>=2.0.60",
+]
+
+[project.scripts]
+video-to-lottie = "video_to_lottie.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["video_to_lottie"]
+
